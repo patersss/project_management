@@ -11,7 +11,7 @@ from random import Random
 ROOT = Path(__file__).parent
 START = date(2027, 1, 11)
 LIMIT = (2, 1, 1)
-SHIFT = (8, 4, 4)
+SHIFT = (8, 8, 8)
 
 
 def day(n):
